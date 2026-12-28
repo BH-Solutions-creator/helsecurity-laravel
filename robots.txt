@@ -1,0 +1,6 @@
+# Sitio en desarrollo: no indexar todavía.
+# Al lanzarlo, reemplazar por:
+#   User-agent: *
+#   Allow: /
+User-agent: *
+Disallow: /

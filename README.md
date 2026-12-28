@@ -23,3 +23,15 @@ Abrí `index.html` en el navegador, o levantá un servidor local:
 ```bash
 python3 -m http.server
 ```
+
+## Publicación en Netlify
+
+El repo ya trae `netlify.toml`, así que no hay que configurar nada a mano:
+
+1. En [app.netlify.com](https://app.netlify.com), **Add new project → Import an existing project → GitHub**.
+2. Elegí el repo `helsecurity-laravel` y la rama `master`.
+3. Dejá vacío el comando de build y el directorio de publicación (los toma del `netlify.toml`) y tocá **Deploy**.
+
+Cada vez que se suba un cambio a `master`, Netlify actualiza el sitio solo.
+
+**Mientras está en desarrollo**, el sitio pide a los buscadores que no lo indexen (`robots.txt` y el encabezado `X-Robots-Tag` en `netlify.toml`). Al lanzarlo oficialmente hay que quitar esas dos cosas.
